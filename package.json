@@ -1,16 +1,23 @@
 {
-  "name": "mi-sitio-express",
+  "name": "despliegue",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev":"nodemon app.js",
+    "start" : "node app.js"
   },
   "keywords": [],
-  "author": "",
+  "author": "diegocolca <diego.colca@tecsup.edu.pe>",
   "license": "ISC",
   "dependencies": {
     "ejs": "^3.1.10",
     "express": "^5.1.0"
+  },
+  "private": false,
+  "devDependencies": {
+    "dotenv": "^17.2.3",
+    "nodemon": "^3.1.10"
   }
 }
